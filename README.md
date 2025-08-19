@@ -1,2 +1,1 @@
-# github-first
-açıklama yazmak
+bu dosyayı github üzerinden oluşturdum
